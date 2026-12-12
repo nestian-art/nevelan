@@ -1,73 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="style.css">
     <script src="script.js" defer></script>
     <meta property="og:title" content="Nevelan Server Modpack" />
-    <meta property="og:description" content="Minecraft server dengan modpack fantasy dengan pemasangan seperti resource pack otomatis." />
+    <meta property="og:description"
+        content="Minecraft server dengan modpack fantasy dengan pemasangan seperti resource pack otomatis." />
     <meta property="og:image" content="https://nevelan.asia/og-img.png" />
     <meta property="og:url" content="https://nevelan.asia/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Nevelan Minecraft Server" />
+    <link href="https://fonts.cdnfonts.com/css/minecraft-3" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oxanium:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
     <title>Nevelan</title>
 </head>
+
 <body>
     <div class="navbar">
         <img src="logo.png">
         <ul>
-            <li><a href="#home">home</a></li>
-            <li><a href="#tutorial">tutorial</a></li>
-            <li><a href="#komunitas">komunitas</a></li>
-            <li><a href="index.html">server status</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#tutorial">Tutorial</a></li>
+            <li><a href="#modpack">Modpack</a></li>
+            <li><a href="#komunitas">Komunitas</a></li>
         </ul>
     </div>
     <div id="home">
-        <ul>
-          <li><a href="#galeri">Galeri</a></li>
-          <li><a href="#tutorial">Tutorial</a></li>
-          <li><a href="https://dl.dropbox.com/scl/fi/svjzyfx6j9ilfsw8pgnus/Nevelan-Core-Mod-2.0.0.zip?rlkey=nhqhyn2l69z8hnkvlfd6n2euz&st=v70xttuk&dl=1">Modpack</a></li>
-        </ul>
-        <p>
-          Server Minecraft yang penuh penjelajahan dan konten baru. Temukan berbagai senjata, boss, magic, dan pertarungan epic.
+        <h1>Nevelan</h1>
+        <p class="description">
+            Server Minecraft yang penuh penjelajahan dan konten baru. Temukan berbagai senjata, boss, magic, dan
+            pertarungan epic.
         </p>
+        <div class="IP">
+            <h2>IP :</h2>
+            <div onclick="clipboard_copy('nevelan.asia')" class="IP-text"><a>nevelan.asia</a></div>
+        </div>
     </div>
-    <div id="galeri">
-        <div class="slider">
-            <div class="slides">
-                <img src="galeri_slides/1.png">
-                <img src="galeri_slides/2.png">
-                <img src="galeri_slides/3.png">
-                <img src="galeri_slides/4.png">
-                <img src="galeri_slides/5.png">
-                <img src="galeri_slides/6.png">
-                <img src="galeri_slides/7.png">
-                <img src="galeri_slides/8.png">
-                <img src="galeri_slides/9.png">
-                <img src="galeri_slides/10.png">
-                <img src="galeri_slides/11.png">
-                <img src="galeri_slides/12.png">
-                <img src="galeri_slides/13.png">
-                <img src="galeri_slides/14.png">
-                <img src="galeri_slides/15.png">
+
+    <div class="Feature-Home">
+        <div class="merge">
+            <img src="icon/sword.png" width="34px" height="34px">
+            <div>
+                <a>Epic Fight</a>
+                <p>Sistem pertarungan custom</p>
+            </div>
+
+            <img src="icon/cloud.png" width="34px" height="34px">
+            <div>
+                <a>Multiplayer Server</a>
+                <p>Temui pemain lain</p>
+            </div>
+
+            <img src="icon/leaf.png" width="34px" height="34px">
+            <div>
+                <a>Long Survival</a>
+                <p>Banyak resource exploring</p>
+            </div>
+
+            <img src="icon/java.png" width="34px" height="34px">
+            <div>
+                <a>Modded & Economy</a>
+                <p>Simulasi ekonomi didampingi mod</p>
             </div>
         </div>
     </div>
-    <div id="tutorial">
-        <div class="header">
-            <h1>Tutorial Masuk Server</h1>
+
+    <div id="galeri">
+        <h1>Galeri Server</h1>
+
+        <div class="gallery-wrapper">
+            <div class="gallery-track" id="galleryTrack">
+
+                <div class="gallery-page">
+                    <img src="galeri_slides/1.png">
+                    <img src="galeri_slides/2.png">
+                    <img src="galeri_slides/3.png">
+                    <img src="galeri_slides/4.png">
+                    <img src="galeri_slides/5.png">
+                    <img src="galeri_slides/6.png">
+                </div>
+
+                <div class="gallery-page">
+                    <img src="galeri_slides/7.png">
+                    <img src="galeri_slides/8.png">
+                    <img src="galeri_slides/9.png">
+                    <img src="galeri_slides/10.png">
+                    <img src="galeri_slides/11.png">
+                    <img src="galeri_slides/12.png">
+                </div>
+
+                <div class="gallery-page">
+                    <img src="galeri_slides/13.png">
+                    <img src="galeri_slides/14.png">
+                    <img src="galeri_slides/15.png">
+                </div>
+
+            </div>
         </div>
-        <ul>
-            <li><a>1. Download modpack Nevelan di first page website</a></li>
-            <li><a>2. Buat Minecraft Forge 1.20.1 loader terbaru</a></li>
-            <li><a>3. Buka directory mods</a></li>
-            <l1><a>4. Copy dan paste zip modpack di directory mods</a></l1>
-            <li><a>5. Ekstrak zip</a></li>
-            <li><a>6. Install mod FPS boost #Optional</a></li>
-        </ul>
+
+        <div class="gallery-navigation">
+            <button onclick="moveGallery(-1)">❮</button>
+            <span id="galleryPage">1 / 3</span>
+            <button onclick="moveGallery(1)">❯</button>
+        </div>
     </div>
+    <div id="tutorial">
+        <h1>Tutorial Masuk Server</h1>
+        <div class="instruksi">
+            <div class="instruksi-text">
+                <p>1. Download modpack Nevelan di first page website</p>
+                <p>2. Buat Minecraft Forge 1.20.1 loader terbaru</p>
+                <p>3. Buka directory mods</p>
+                <p>4. Copy dan paste zip modpack di directory mods</p>
+                <p>5. Ekstrak zip</p>
+                <p>6. Install mod FPS boost #Optional</p>
+                <p>7. Masuk server dengan IP yang ada di halaman pertama</p>
+            </div>
+
+            <div class="instruksi-icon">
+                <img src="icon/server.png">
+
+            </div>
+        </div>
     </div>
+
+    <div id="modpack">
+        <h1>Modpack</h1>
+        <div class="download">
+            <div class="button" onclick="redirect('https://dl.dropbox.com/scl/fi/c1ecqmfqq3717u4gap9ar/Nevelan-Core-Mod-2.0.0.zip?rlkey=vu4g2h2ld20w1vj0xmny9x0wv&st=xdhsnh0e&dl=1')">
+                <h2>Nevelan Core Modpack 2.0.0</h2>
+                <p>Modpack inti yang wajib dipasang.</p>
+            </div>
+            <div class="button" onclick="redirect('https://dl.dropbox.com/scl/fi/zhucl4479hn498j4fcjy6/Nevelan-Performance-Mod-1.0.0.zip?rlkey=9yri27lbrbzzp6tqwap06drsu&st=ffrh5mt4&dl=1')">
+                <h2>Nevelan Performance Modpack 1.0.0</h2>
+                <p>Optimizer agar semakin ringan.</p>
+            </div>
+            <div class="button" onclick="redirect('')">
+                <h2>Nevelan QOL Modpack 1.0.0</h2>
+                <p>QOL agar gameplay ga boring dan lebih hidup.</p>
+            </div>
+        </div>
+    </div>
+
     <div id="komunitas">
         <h1>Link Komunitas</h1>
         <p>Pingin cari teman satu server dan ngobrol bareng secara out game?</p>
@@ -77,4 +157,5 @@
         </div>
     </div>
 </body>
+
 </html>

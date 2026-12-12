@@ -1,34 +1,32 @@
-const home = document.querySelector("#home");
-const navbar = document.querySelector("ul");
+let currentPage = 0;
 
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            navbar.classList.remove("scrolled");
-        } else {
-            navbar.classList.add("scrolled");
-        }
-    });
-}, {
-    threshold: 0
-});
+const galleryTrack = document.getElementById("galleryTrack");
+const galleryPages = document.querySelectorAll(".gallery-page");
+const galleryPageText = document.getElementById("galleryPage");
 
-observer.observe(home);
+function moveGallery(direction) {
+    currentPage += direction;
 
-
-const slides = document.querySelector(".slides");
-const images = slides.querySelectorAll("img");
-
-let index = 0;
-
-function nextSlide() {
-    index++;
-
-    if (index >= images.length) {
-        index = 0;
+    if (currentPage < 0) {
+        currentPage = 0;
     }
 
-    slides.style.transform = `translateX(-${index * 100}%)`;
+    if (currentPage >= galleryPages.length) {
+        currentPage = galleryPages.length - 1;
+    }
+
+    galleryTrack.style.transform =
+        `translateX(-${currentPage * 102.25}%)`;
+
+    galleryPageText.textContent =
+        `${currentPage + 1} / ${galleryPages.length}`;
 }
 
-setInterval(nextSlide, 4000);
+function clipboard_copy(t) {
+    navigator.clipboard.writeText(t)
+    alert("Copied!")
+}
+
+function redirect(l) {
+    window.location.href = l;
+}
